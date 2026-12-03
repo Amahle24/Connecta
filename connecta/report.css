@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: #111;
+    color: #fff;
+    padding-top: 20px;
+    z-index: 1;
+
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    margin: 2px 0;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background: orange;
+    color: black;
+}
+
+.logout {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 80%;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.report-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.report-container h2 {
+  margin-bottom: 1rem;
+}
+
+.report-container label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.report-container input,
+.report-container textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.report-container button {
+  margin-top: 1.5rem;
+  background-color: #0078d4;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.report-container .report {
+  margin-top: 1.5rem;
+  background-color: #7e878d;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+

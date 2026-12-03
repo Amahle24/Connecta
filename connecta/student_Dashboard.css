@@ -1,0 +1,258 @@
+/* ===== General Layout ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f8fa;
+  color: #333;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+    .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: #111;
+    color: #fff;
+    padding-top: 20px;
+    z-index: 1;
+
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    margin: 2px 0;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background: orange;
+    color: black;
+}
+
+.logout {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 80%;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.badge {
+  background-color: #ef4444;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  margin-left: 6px;
+}
+/* ===== Main Content ===== */
+.main-content {
+  margin-left: 200px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* ===== Topbar ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 30px;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.topbar h1 {
+  font-size: 22px;
+  color: #333;
+  margin: 0;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ===== Search Bar ===== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 6px 12px;
+  border-radius: 25px;
+  width: 250px;
+  transition: box-shadow 0.3s;
+}
+
+.search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  padding-left: 8px;
+  width: 100%;
+  font-size: 14px;
+}
+
+.search-bar:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ===== Icons ===== */
+.icons {
+  display: flex;
+  gap: 18px;
+  position: relative;
+}
+
+.icon-wrapper {
+  position: relative;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.icon-wrapper:hover {
+  background: #f1f1f1;
+}
+
+.icon-wrapper i {
+  width: 22px;
+  height: 22px;
+  color: #333;
+}
+
+.badge {
+  position: absolute;
+  top: 3px;
+  right: 2px;
+  background: #dc3545;
+  color: #fff;
+  font-size: 10px;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+/* ===== Dropdowns ===== */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 220px;
+  z-index: 10;
+}
+
+.dropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+}
+
+.dropdown li {
+  padding: 8px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.dropdown li:hover {
+  background: #f4f4f4;
+}
+
+.dropdown a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+}
+
+/* ===== Cards and Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  padding: 25px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  padding: 20px;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 18px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+
+/* ===== Calendar ===== */
+.calendar-card {
+  height: 600px;
+}
+
+#calendar {
+  margin-top: 10px;
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .search-bar {
+    width: 180px;
+  }
+  .topbar h1 {
+    font-size: 18px;
+  }
+}

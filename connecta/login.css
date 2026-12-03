@@ -1,0 +1,267 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7fa;
+}
+
+.container {
+  display: flex;
+  width: 900px;
+  max-width: 95%;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  background: #FFC107; /* orange design side */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.left-panel h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.left-panel p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.left-panel .btn.secondary {
+  background: #fff;
+  color: #FFC107;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.left-panel .btn.secondary:hover {
+  background: #f0f0f0;
+}
+
+/* Right Panel (form) */
+.right-panel {
+  flex: 1.2;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-in-form {
+  width: 100%;
+  max-width: 350px;
+}
+
+.sign-in-form h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #333;
+}
+
+.input-field {
+  position: relative;
+  margin: 15px 0;
+}
+
+.input-field i {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px 40px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.input-field input:focus {
+  border-color: #ff914d;
+}
+
+.btn.solid {
+  width: 100%;
+  padding: 12px;
+  background: #FFC107;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s ease;
+}
+
+.btn.solid:hover {
+  background:#FFC107;
+}
+
+.form-message {
+  margin-bottom: 10px;
+  color: red;
+  font-size: 14px;
+}
+
+.resend {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+/* back button */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: transparent;
+  color: ORANGE;
+  border: 2px solid ORANGE;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 1000;
+  transition: 0.3s ease;
+}
+
+.back-btn i {
+  margin-right: 8px;
+}
+
+.back-btn:hover {
+  background: orange;
+  color: white;
+}
+
+/* Role dropdown styled like inputs */
+.input-field select {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+  background: #fff;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='gray'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px 16px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* On focus */
+.input-field select:focus {
+  border-color: orange;
+  box-shadow: 0 0 6px rgba(255, 165, 0, 0.3);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .input-field select {
+    font-size: 16px;
+    padding: 14px 14px 14px 40px;
+  }
+}
+
+/*--eye icon --*/
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 45px; /* space for the eye icon */
+  box-sizing: border-box;
+}
+
+.password-wrapper .toggle-password {
+  position: absolute;
+  right: 10px;   /* align to far right inside box */
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 22px;
+  height: 22px;
+  opacity: 0.7;
+}
+
+.password-wrapper .toggle-password:hover {
+  opacity: 1;
+}
+
+
+/* =======================RESPONSIVE PAGE======================= */
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .left-panel h2,
+  .right-panel h2 {
+    font-size: 24px;
+  }
+
+  .input-field {
+    margin: 10px 0;
+  }
+
+  .input-field input,
+  .input-field select {
+    padding: 12px 16px;
+  }
+
+  .btn.solid,
+  .btn.secondary,
+  .back-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .form-message {
+    font-size: 13px;
+  }
+}

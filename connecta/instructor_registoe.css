@@ -1,0 +1,142 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  padding: 40px;
+  margin: 0;
+}
+
+.form-box {
+  max-width: 750px;
+  margin: auto;
+  background: #fff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #333;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #444;
+}
+
+label {
+  display: block;
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: normal;
+  color: #333;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.3s, box-shadow 0.3s;
+  background: #fff;
+  appearance: none;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: orange;
+  box-shadow: 0 0 6px rgba(255,165,0,0.3);
+  outline: none;
+}
+
+select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='gray' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 18px;
+}
+
+/* Buttons */
+button, .back-btn {
+  margin-top: 25px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+.yellow-btn {
+  background: orange;
+  color: #fff;
+}
+
+.yellow-btn:hover {
+  background: #f9b433;
+}
+
+.back-btn {
+  background: #555;
+  color: #fff;
+}
+
+.back-btn:hover {
+  background: #333;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .form-box {
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  input, select, textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .back-btn, .yellow-btn {
+    width: 100%;
+    float: none;
+  }
+}
+
+@media (max-width: 480px) {
+  h2 {
+    font-size: 20px;
+  }
+
+  button, .back-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

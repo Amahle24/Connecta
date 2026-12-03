@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #1F1F1F;
+  color: white;
+  position: fixed;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.logout {
+    background: #e74c3c;
+  color: white;
+  width: 150px;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 180px;
+}
+
+.main-content {
+  margin-left: 240px;
+  padding: 30px;
+}
+
+.main-content p {
+  color: #535353;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header input {
+  width: 300px;
+  padding: 8px;
+  margin-left: 32px;
+  border-radius: 15px;
+  border-color: #e7e7e7;
+}
+
+.icons span {
+  margin-left: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.invoice-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  margin-right: 399px;
+  align-items: center;
+}
+
+.invoice-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 3px 5px 10px 10px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 500px;
+}
+
+
+.invoice-left p,
+.invoice-right p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+  
+}
+
+.invoice-right {
+  text-align: right;
+  line-height:20px;
+}
+
+.invoice-card {
+  background-color: #fff;
+  border-left: 5px solid #f1c40f; /* Yellow accent */
+  padding: 15px 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 500px;
+}
+
+.invoice-card:hover {
+  transform: scale(1.02);
+}
+
+.invoice-card h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+
+.invoice-card p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+
+/************************************************************************************************/
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,14 @@
+p {
+    font-size: 14px;
+    color: #555;
+}
+
+p[style*="green"] {
+    color: green;
+    font-weight: bold;
+}
+
+p[style*="red"] {
+    color: red;
+    font-weight: bold;
+}

@@ -1,0 +1,170 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9fc;
+}
+/* Sidebar */
+.sidebar {
+  position:fixed;
+  width: 200px;
+  background: #111;
+  color: white;
+  padding: 20px;
+  height: 100vh;
+}
+
+.sidebar h2 {
+  color: orange;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: orange;
+  color: black;
+}
+
+.logout {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  margin-top: 20px;
+  cursor: pointer;
+}
+/* Main Content Layout */
+.main-content {
+  margin-left: 240px;
+  padding: 20px;
+  flex: 1;
+  padding: 2rem;
+  background-color: #fefefe;
+  font-family: 'Segoe UI', sans-serif;
+  overflow-y: auto;
+}
+
+/* Page Title */
+.main-content h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.notification {
+  background-color: #eaf4ff;
+  border-left: 4px solid #0078d4;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  border-radius: 6px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.notification strong {
+  font-size: 1rem;
+}
+
+.notification form {
+  margin: 0;
+}
+
+.withdraw-btn {
+  background-color: #0078d4;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+
+
+/* Filters */
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filters select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+/* Earnings Overview */
+.earnings-overview {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.earnings-box {
+  flex: 1;
+  background-color: #f5faff;
+  border: 1px solid #d0e6ff;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.earnings-box h3 {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.earnings-box p {
+  font-size: 1.4rem;
+  color: #d83b01;
+  font-weight: bold;
+}
+
+/* Chart Section */
+.chart-section {
+  margin-top: 2rem;
+}
+
+.chart-section h2 {
+  font-size: 1.2rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+/* Placeholder for Chart */
+.chart-placeholder {
+  height: 300px;
+  background: linear-gradient(to right, #e0f0ff, #f0f8ff);
+  border: 1px solid #cce0ff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 1rem;
+}

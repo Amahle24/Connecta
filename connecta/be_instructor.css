@@ -1,0 +1,298 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #fdfdfd;
+  color: #333;
+}
+
+/* Hero with Banner */
+.hero {
+  background: url("profs.png") center/cover no-repeat;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.55); /* dark overlay */
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+  padding: 40px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+}
+
+.hero-btn {
+  background: #ffa500;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background: #333;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* Section titles */
+section h2 {
+  font-size: 2rem;
+  color: #303030;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Requirements */
+.req-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.req-item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.req-item i {
+  font-size: 2.5rem;
+  color: #ffa500;
+  margin-bottom: 12px;
+}
+
+.req-item p {
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Positions */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card i {
+  font-size: 2.5rem;
+  color: #ffa500;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-weight: 600;
+  margin: 0;
+}
+
+/* How to Apply */
+.how-to-apply ol {
+  margin: 20px auto;
+  max-width: 600px;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.apply-btn {
+  display: block;
+  background: #ffa500;
+  color: #fff;
+  padding: 14px 30px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 600;
+  margin: 30px auto 0;
+  max-width: 200px;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #333;
+}
+
+/* -----------------------footer--------------- */
+footer {
+  background-color: #1f1f1f;
+  color: #fff;
+  padding: 50px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ---------------- Left: Logo +Social ---------------- */
+.footer-left {
+  flex: 1 1 300px;
+}
+
+.footer-logo-subscribe {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-logo-img {
+  width: 200px;
+  margin-left: -20px;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* ---------------- Middle: Company ---------------- */
+.footer-middle {
+  flex: 1 1 200px;
+  text-align: center;
+  margin-top: -160px;
+}
+
+.footer-middle h3 {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ffa500;
+}
+
+/* ---------------- Right: Contact ---------------- */
+.footer-right {
+  flex: 1 1 300px;
+  text-align: left;
+  margin-top: -190px;
+}
+
+.footer-contact p {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+/* ---------------- Bottom Copyright ---------------- */
+.footer-bottom {
+  text-align: center;
+  margin-top: 150px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-left,
+  .footer-right {
+    width: 100%;
+    align-items: center;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .footer-newsletter form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-logo-img {
+    margin: 0 auto 20px;
+  }
+}
